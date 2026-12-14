@@ -1,3 +1,5 @@
-langchain-deepseek==1.2.1
+langchain-gigachat==0.5.1
 python-dotenv>=1,<2
 ipykernel>=6,<8
+pandas>=2.2,<4
+pydantic>=2,<3
